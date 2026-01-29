@@ -1,0 +1,8 @@
+
+{
+  "name": "Countdown Laurea",
+  "description": "Un'app elegante e motivazionale per il conto alla rovescia verso il giorno della tua laurea, con supporto AI per discorsi motivazionali e immagini celebrative.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
